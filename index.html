@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Job Scraper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🕵️‍♂️ LinkedIn Job Scraper</h1>
+        
+        <div class="form-group">
+            <input type="text" id="jobTitle" placeholder="Job Title (e.g. Python Developer)">
+            <input type="text" id="jobLocation" placeholder="Location (e.g. Toronto)">
+            <button onclick="startScraping()">Scrape Jobs</button>
+        </div>
+
+        <p id="loadingMsg" style="display: none; color: #0a66c2; font-weight: bold;">
+            ⏳ Scraping LinkedIn... Please wait!
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Job Title</th>
+                    <th>Company</th>
+                    <th>Time Posted</th>
+                    <th>Applicants</th>
+                </tr>
+            </thead>
+            <tbody id="resultsBody">
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
